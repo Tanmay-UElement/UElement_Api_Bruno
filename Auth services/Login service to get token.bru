@@ -1,0 +1,27 @@
+meta {
+  name: Login service to get token
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:8000/api/v1/auth/login
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzOTZhODk5MC0yNDJjLTRhMWUtYWM2My1hOWJkYjkxMDBiZTkiLCJ0ZW5hbnRJZCI6ImQzMTg1YjNkLTc4ZDYtNDVkMC1iZjdiLWQ2ZmExZWUxMTZmZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzA1NDUwLCJleHAiOjE3NzMzMDYzNTB9.WKeK4QtQuZBKKutJ-qd2Im5Cvy26e_-BwjNhtrSpPuw
+}
+
+body:json {
+  {
+  "email":"tanmay@uelement.in",
+    "password":"TJ@tanmay"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

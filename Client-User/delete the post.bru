@@ -1,0 +1,20 @@
+meta {
+  name: delete the post
+  type: http
+  seq: 33
+}
+
+delete {
+  url: http://localhost:3022/api/v1/community/dbf44cf6-84b0-4d97-8b97-82187b14f06e
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjliMjhjNDYyLWM5MDctNDdlNC05MzUxLWVlZmQ3Yzg5OGViOSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwidGVuYW50SWQiOiI4ZjgxZDgxZC01MzAzLTRmMDYtOTk0OC01Y2MzYjU3YWRhNDAiLCJ0eXBlIjoiY2xpZW50X3VzZXIiLCJpYXQiOjE3NzMzNTQxMjcsImV4cCI6MTc3MzM1NTAyN30.YGYNA1kFBsjA2OEQvRMDrc63Okc8EdPXao5GDDcvOdM
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

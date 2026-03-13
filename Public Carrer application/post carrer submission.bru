@@ -1,0 +1,50 @@
+meta {
+  name: post carrer submission
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:3031/api/v1/career-applications/
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwODc3MjkyLCJleHAiOjE3NzA4NzgxOTJ9.7MSI9P3MagGEigfJ771_PAqNn8tN0R_upGqKanjAJDs
+}
+
+body:json {
+  {
+    "careerId": "b79465bc-aa48-4444-9142-199bcd313305",
+    "fullName": "kaustubh nigga",
+    "email": "rohit.sharma@outlook.com",
+    "phone": "+919812345678",
+    "currentLocation": "Bengaluru",
+    "resumeUrl": "https://files.example.com/resumes/rohit.pdf",
+    "linkedinUrl": "https://www.linkedin.com/in/rohit-sharma",
+    "githubUrl": "https://github.com/rohitsharma",
+    "yearsOfExperience": 4,
+    "currentCompany": "TechNova Pvt Ltd",
+    "currentTitle": "Senior Backend Engineer",
+    "noticePeriod": "60 days",
+    "currentCompensation": "12 LPA",
+    "expectedCompensation": "16 LPA",
+    "workAuthorization": "India",
+    "preferredWorkMode": "hybrid",
+    "availabilityDate": "2026-04-15",
+    "source": "LinkedIn",
+    "additionalQuestions": {
+      "systemDesignExperience": "Yes",
+      "microservices": "Extensive"
+    },
+    "consentToDataProcessing": true,
+    "status": "reviewing"
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

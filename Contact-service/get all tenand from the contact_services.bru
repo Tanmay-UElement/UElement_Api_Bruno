@@ -1,0 +1,20 @@
+meta {
+  name: get all tenand from the contact_services
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:3004/api/v1/contacts
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwMjcxMTA3LCJleHAiOjE3NzAyNzIwMDd9.hDNf-WhfSbHVKYkMD2jyV3VGg0LNy8EoODBQL15nIkA
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,20 @@
+meta {
+  name: delete a specific user data
+  type: http
+  seq: 6
+}
+
+delete {
+  url: http://localhost:3004/api/v1/contacts/f61b7e1e-626f-4f01-9b14-c4ced72b4f7e
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwMjcwODA4LCJleHAiOjE3NzAyNzE3MDh9.nLZeGhou6lgldD-LZv0BfufbCR__Rwakjcnj1eaggqw
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

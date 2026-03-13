@@ -1,0 +1,27 @@
+meta {
+  name: get tenant scheam
+  type: http
+  seq: 16
+}
+
+patch {
+  url: http://localhost:8000/api/v1/tenants/me/theme/41348c5e-d5d9-47d6-8bd7-268b919453a4
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0MDUyODI2Yi0zZTJlLTRlZTMtOTVlOC1hZDRmMmMxNzhlNWIiLCJ0ZW5hbnRJZCI6ImJlZDcyMDI4LWJmYTQtNGM1Yy1hMGExLWQ3ZTUxMDEzOTc2OSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzcyMjQ1MTcyLCJleHAiOjE3NzIyNDYwNzJ9.T0NbRMBctsJR8n1ynOOT1gCeVzxQQ4UXuxLJChAi1o0
+}
+
+body:json {
+  {
+    "baseColor":"#132",
+    "baseImg":"1232"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

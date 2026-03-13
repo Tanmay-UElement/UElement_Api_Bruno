@@ -1,0 +1,34 @@
+meta {
+  name: Create community post
+  type: http
+  seq: 20
+}
+
+post {
+  url: http://localhost:8000/api/v1/community/
+  body: json
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug:  tanmay-177331355728
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjliMjhjNDYyLWM5MDctNDdlNC05MzUxLWVlZmQ3Yzg5OGViOSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwidGVuYW50SWQiOiI4ZjgxZDgxZC01MzAzLTRmMDYtOTk0OC01Y2MzYjU3YWRhNDAiLCJ0eXBlIjoiY2xpZW50X3VzZXIiLCJpYXQiOjE3NzMzNTQxMjcsImV4cCI6MTc3MzM1NTAyN30.YGYNA1kFBsjA2OEQvRMDrc63Okc8EdPXao5GDDcvOdM
+}
+
+body:json {
+  {
+    "title": "First Community Post",
+    "body": "This is my first post in community",
+    "extra_field": {
+      "category": "general"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

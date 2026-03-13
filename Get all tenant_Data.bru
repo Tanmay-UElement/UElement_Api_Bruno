@@ -1,0 +1,20 @@
+meta {
+  name: Get all tenant_Data
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://localhost:3010/api/v1/testimonials?tenant_id=1dd4444f-aabf-47b3-9b2e-1d0f8c832d2d
+  body: none
+  auth: inherit
+}
+
+params:query {
+  tenant_id: 1dd4444f-aabf-47b3-9b2e-1d0f8c832d2d
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,57 @@
+meta {
+  name: post data into the Job submission
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:3031/api/v1/public/careers/c3195ed2-eb2b-4126-b011-eed85d47480e/applications
+  body: json
+  auth: inherit
+}
+
+headers {
+  x-tenant-slug: tanmay-1770180318260
+}
+
+body:json {
+  {
+    "fullName": "Rahul Sharma",
+    "email": "rahul.sharma@example.com",
+    "phone": "+91 9876543210",
+    "currentLocation": "Bengaluru",
+    "resumeUrl": "https://example.com/resume/rahul-sharma.pdf",
+    "coverLetter": "I am excited to apply for this role and believe my skills align well with the requirements.",
+    "linkedinUrl": "https://www.linkedin.com/in/rahulsharma",
+    "portfolioUrl": "https://rahulsharma.dev",
+    "githubUrl": "https://github.com/rahulsharma",
+    "yearsOfExperience": 3,
+    "currentCompany": "TechNova Pvt Ltd",
+    "currentTitle": "Software Engineer",
+    "noticePeriod": "30 days",
+    "currentCompensation": "6 LPA",
+    "expectedCompensation": "8 LPA",
+    "workAuthorization": "Indian Citizen",
+    "willingToRelocate": true,
+    "preferredWorkMode": "hybrid",
+    "availabilityDate": "2026-03-15",
+    "source": "LinkedIn",
+    "additionalQuestions": {
+      "whyJoinUs": "Your product vision strongly aligns with my interests.",
+      "openSourceExperience": true,
+      "noticePeriodConfirmed": "Yes"
+    },
+    "consentToDataProcessing": true,
+    "status": "new",
+    "extra_field": {
+      "referrer": "Employee Referral",
+      "utm_campaign": "spring_hiring_2026"
+    }
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

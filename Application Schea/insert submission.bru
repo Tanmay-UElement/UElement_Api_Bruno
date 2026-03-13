@@ -1,0 +1,238 @@
+meta {
+  name: insert submission
+  type: http
+  seq: 10
+}
+
+post {
+  url: '''
+    {
+      "name": "Career Application",
+      "fields": [
+        {
+          "name": "id",
+          "label": "ID",
+          "type": "text",
+          "editable": false,
+          "showInList": true
+        },
+        {
+          "name": "careerId",
+          "label": "Career",
+          "type": "relation",
+          "required": true,
+          "showInList": true,
+          "help": "Associated job posting"
+        },
+        {
+          "name": "fullName",
+          "label": "Full Name",
+          "type": "text",
+          "required": true,
+          "showInList": true,
+          "placeholder": "John Doe"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "showInList": true,
+          "placeholder": "john@example.com"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "text",
+          "required": false,
+          "showInList": true,
+          "placeholder": "+91 XXXXX XXXXX"
+        },
+        {
+          "name": "currentLocation",
+          "label": "Current Location",
+          "type": "text",
+          "required": false,
+          "showInList": true,
+          "placeholder": "Bengaluru"
+        },
+        {
+          "name": "resumeUrl",
+          "label": "Resume URL",
+          "type": "url",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "coverLetter",
+          "label": "Cover Letter",
+          "type": "textarea",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "linkedinUrl",
+          "label": "LinkedIn",
+          "type": "url",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "portfolioUrl",
+          "label": "Portfolio",
+          "type": "url",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "githubUrl",
+          "label": "GitHub",
+          "type": "url",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "yearsOfExperience",
+          "label": "Years of Experience",
+          "type": "number",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "currentCompany",
+          "label": "Current Company",
+          "type": "text",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "currentTitle",
+          "label": "Current Title",
+          "type": "text",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "noticePeriod",
+          "label": "Notice Period",
+          "type": "text",
+          "required": false,
+          "showInList": true,
+          "placeholder": "30 days"
+        },
+        {
+          "name": "currentCompensation",
+          "label": "Current Compensation",
+          "type": "text",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "expectedCompensation",
+          "label": "Expected Compensation",
+          "type": "text",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "workAuthorization",
+          "label": "Work Authorization",
+          "type": "text",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "willingToRelocate",
+          "label": "Willing to Relocate",
+          "type": "select",
+          "required": false,
+          "showInList": true,
+          "options": [
+            "true",
+            "false"
+          ]
+        },
+        {
+          "name": "preferredWorkMode",
+          "label": "Preferred Work Mode",
+          "type": "select",
+          "required": false,
+          "showInList": true,
+          "options": [
+            "onsite",
+            "hybrid",
+            "remote"
+          ]
+        },
+        {
+          "name": "availabilityDate",
+          "label": "Availability Date",
+          "type": "date",
+          "required": false,
+          "showInList": true
+        },
+        {
+          "name": "source",
+          "label": "Source",
+          "type": "text",
+          "required": false,
+          "showInList": true,
+          "placeholder": "LinkedIn / Website"
+        },
+        {
+          "name": "additionalQuestions",
+          "label": "Additional Questions",
+          "type": "json",
+          "required": false,
+          "showInList": false,
+          "help": "Custom questions answered by candidate"
+        },
+        {
+          "name": "consentToDataProcessing",
+          "label": "Consent Given",
+          "type": "select",
+          "required": true,
+          "showInList": true,
+          "options": [
+            "true",
+            "false"
+          ]
+        },
+        {
+          "name": "status",
+          "label": "Application Status",
+          "type": "select",
+          "required": true,
+          "showInList": true,
+          "options": [
+            "new",
+            "reviewing",
+            "interview",
+            "rejected",
+            "hired"
+          ]
+        },
+        {
+          "name": "extra_field",
+          "label": "Extra Fields",
+          "type": "json",
+          "required": false,
+          "showInList": true,
+          "help": "Dynamic key-value metadata for this posting"
+        },
+        {
+          "name": "createdAt",
+          "label": "Applied At",
+          "type": "date",
+          "editable": false,
+          "showInList": true
+        }
+      http://localhost:3031/api/v1/public
+'''
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

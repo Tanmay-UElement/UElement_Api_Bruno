@@ -1,0 +1,16 @@
+meta {
+  name: Resend Email Verification
+  type: http
+  seq: 22
+}
+
+post {
+  url: http://localhost:8000/api/v1/client-users/resend-verification
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,24 @@
+meta {
+  name: get comments by id
+  type: http
+  seq: 24
+}
+
+get {
+  url: http://localhost:8000/api/v1/community/comments/dc0a78a0-747e-4588-a6cc-031fbc057310
+  body: none
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1773309247736
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4Y2Y3ODMzYi0zZjRlLTQ3YTMtOGMwMC1mYTNmZTEyMDMxOGUiLCJ0ZW5hbnRJZCI6IjgxNmUyMzgzLWYzYzYtNDUxZi05YzBkLWJkMzFiODk5MTYyZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzA5Mjg4LCJleHAiOjE3NzMzMTAxODh9.jgFh8S60Lku-FvQBbOyVviWG24fSQtv0hkO1V9t2lJQ
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

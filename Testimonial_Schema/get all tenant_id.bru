@@ -1,0 +1,15 @@
+meta {
+  name: get all tenant_id
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3010/api/v1/testimonials/
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

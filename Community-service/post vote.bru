@@ -1,0 +1,27 @@
+meta {
+  name: post vote
+  type: http
+  seq: 24
+}
+
+post {
+  url: http://localhost:8000/api/v1/community/comments/53569573-3838-4f4d-a4eb-4ecfbbc5897e/vote
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzOTZhODk5MC0yNDJjLTRhMWUtYWM2My1hOWJkYjkxMDBiZTkiLCJ0ZW5hbnRJZCI6ImQzMTg1YjNkLTc4ZDYtNDVkMC1iZjdiLWQ2ZmExZWUxMTZmZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzA3NzQyLCJleHAiOjE3NzMeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4Y2Y3ODMzYi0zZjRlLTQ3YTMtOGMwMC1mYTNmZTEyMDMxOGUiLCJ0ZW5hbnRJZCI6IjgxNmUyMzgzLWYzYzYtNDUxZi05YzBkLWJkMzFiODk5MTYyZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzA5Mjg4LCJleHAiOjE3NzMzMTAxODh9.jgFh8S60Lku-FvQBbOyVviWG24fSQtv0hkO1V9t2lJQzMDg2NDJ9.ehzxn4ciD_Tgu9czwEVwerslk5YF_-k5QbY1BersOQo
+}
+
+body:json {
+  {
+   "value":1,
+   "vote_score":15
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

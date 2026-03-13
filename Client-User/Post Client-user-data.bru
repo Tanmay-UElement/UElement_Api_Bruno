@@ -1,0 +1,39 @@
+meta {
+  name: Post Client-user-data
+  type: http
+  seq: 19
+}
+
+post {
+  url: http://localhost:8000/api/v1/client-users/register
+  body: json
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug:  tanmay-1773336676289
+}
+
+auth:bearer {
+  token: 
+}
+
+body:json {
+  {
+    "email": "tanmay@uelement.in",
+    "password": "TJ@tanmay",
+    "first_name": "Tanmay",
+    "last_name": "Joshi",
+    "phone": "8080383389",
+    "extra_field": {
+      "role": "customer",
+      "source": "web",
+      "plan": "basic"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

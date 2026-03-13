@@ -1,0 +1,24 @@
+meta {
+  name: get all submission data
+  type: http
+  seq: 10
+}
+
+get {
+  url: http://localhost:3031/api/v1/career-applications/schema
+  body: none
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1770180318260
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwODk0ODMxLCJleHAiOjE3NzA4OTU3MzF9.LFM7480UpLu9KGGcmloLW4YazWU18VI8aNTKhsov2-Q
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

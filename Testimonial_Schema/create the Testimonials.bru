@@ -1,0 +1,40 @@
+meta {
+  name: create the Testimonials
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:3010/api/v1/testimonials/
+  body: json
+  auth: inherit
+}
+
+headers {
+  x-tenant-id: 1dd4444f-aabf-47b3-9b2e-1d0f8c832d2d
+}
+
+body:json {
+  {
+    "tenant_id": "c1a1c8c2-4b1e-4f9a-9f3b-123456789abc",
+    "name": "Tanmay Joshi",
+    "designation": "Software Engineer",
+    "company": "ABC Technologies",
+    "testimonial": "This product really improved our workflow.",
+    "company_logo_url": "https://example.com/logo.png",
+    "order": "1",
+    "is_active": "true",
+    "extra_field": {
+      "salary": "12112",
+      "experience": "2 years",
+      "location": "Bangalore",
+      "notice_period": "30 days"
+    }
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

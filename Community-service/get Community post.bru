@@ -1,0 +1,24 @@
+meta {
+  name: get Community post
+  type: http
+  seq: 22
+}
+
+get {
+  url: http://localhost:3022/api/v1/community/
+  body: none
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1773309247736
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjliMjhjNDYyLWM5MDctNDdlNC05MzUxLWVlZmQ3Yzg5OGViOSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwidGVuYW50SWQiOiI4ZjgxZDgxZC01MzAzLTRmMDYtOTk0OC01Y2MzYjU3YWRhNDAiLCJ0eXBlIjoiY2xpZW50X3VzZXIiLCJpYXQiOjE3NzMzNTI1NDksImV4cCI6MTc3MzM1MzQ0OX0.p9bz4DD0fqgvvvVBUMza3dtbLiu-lkR49LT_ZyRIF2Q
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

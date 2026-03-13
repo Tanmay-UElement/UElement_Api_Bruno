@@ -1,0 +1,15 @@
+meta {
+  name: getAllApplications
+  type: http
+  seq: 11
+}
+
+get {
+  url: http://localhost:3031/api/v1/public
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

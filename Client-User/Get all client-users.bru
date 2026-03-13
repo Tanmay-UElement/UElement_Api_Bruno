@@ -1,0 +1,20 @@
+meta {
+  name: Get all client-users
+  type: http
+  seq: 19
+}
+
+get {
+  url: http://localhost:8000/api/v1/client-users
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0MDUyODI2Yi0zZTJlLTRlZTMtOTVlOC1hZDRmMmMxNzhlNWIiLCJ0ZW5hbnRJZCI6ImJlZDcyMDI4LWJmYTQtNGM1Yy1hMGExLWQ3ZTUxMDEzOTc2OSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzcyNTEyNTQwLCJleHAiOjE3NzI1MTM0NDB9.NloGjQKqpvHy1OqSrExxnfQ3L4Cz9cKfaKfCxi1rYWE
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

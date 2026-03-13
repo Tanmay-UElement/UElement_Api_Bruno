@@ -1,0 +1,20 @@
+meta {
+  name: testing
+  type: http
+  seq: 12
+}
+
+get {
+  url: http://localhost:8000/api/v1/career-applications/schema
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwODk1MDEzLCJleHAiOjE3NzA4OTU5MTN9.lApI0LIaHj_StvEUJWOjczrpiN2vlLLkki6tLmrjazA
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

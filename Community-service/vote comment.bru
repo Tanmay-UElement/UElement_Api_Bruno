@@ -1,0 +1,30 @@
+meta {
+  name: vote comment
+  type: http
+  seq: 25
+}
+
+post {
+  url: http://localhost:8000/api/v1/community/comments/dc0a78a0-747e-4588-a6cc-031fbc057310/vote
+  body: json
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1773309247736
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4Y2Y3ODMzYi0zZjRlLTQ3YTMtOGMwMC1mYTNmZTEyMDMxOGUiLCJ0ZW5hbnRJZCI6IjgxNmUyMzgzLWYzYzYtNDUxZi05YzBkLWJkMzFiODk5MTYyZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzA5NjkwLCJleHAiOjE3NzMzMTA1OTB9.QkyggSykrgCHIsdQ979bh999mYmi1e096VaOUlD2YL8
+}
+
+body:json {
+  {
+   "value":1
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

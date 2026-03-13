@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "U_Element_Main_Stay",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,35 @@
+meta {
+  name: Verify Email
+  type: http
+  seq: 21
+}
+
+post {
+  url: http://localhost:8000/api/v1/client-users/verify-email
+  body: json
+  auth: bearer
+}
+
+params:query {
+  ~x-tenant-slug: tanmay-1772513421542
+}
+
+headers {
+  x-tenant-slug: tanmay-1772513421542
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1MjI5Nzk2Zi03NjQ3LTQ5ZmItODk5MS04NjA5ZTVkMTNkYzEiLCJ0ZW5hbnRJZCI6IjIwMzEyZTQwLTY1MTMtNGJmMC04ZTVhLTc3MzllOGVlNDBjNSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzcyNTI1MDU4LCJleHAiOjE3NzI1MjU5NTh9.vdUHPwXkDnryLIZk85rmPnyC7XEf_f_5w3--OeQYFSk
+}
+
+body:json {
+  {
+    "email":"tanmayjosh73@gmail.com",
+     "otp":"386939" 
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

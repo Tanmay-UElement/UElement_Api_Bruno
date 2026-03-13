@@ -1,0 +1,35 @@
+meta {
+  name: Update Title
+  type: http
+  seq: 30
+}
+
+put {
+  url: http://localhost:3022/api/v1/community/posts/dc0a78a0-747e-4588-a6cc-031fbc057310
+  body: json
+  auth: bearer
+}
+
+params:query {
+  ~x-tenant-slug: 
+}
+
+headers {
+  x-tenant-slug: tanmay-1773309247736
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4Y2Y3ODMzYi0zZjRlLTQ3YTMtOGMwMC1mYTNmZTEyMDMxOGUiLCJ0ZW5hbnRJZCI6IjgxNmUyMzgzLWYzYzYtNDUxZi05YzBkLWJkMzFiODk5MTYyZSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6Im93bmVyIiwicm9sZXMiOlsib3duZXIiXSwiaWF0IjoxNzczMzEwNDg1LCJleHAiOjE3NzMzMTEzODV9.4hUsRnQh-ixwhhsNynlu0mMEDXljoK9IlNCbOE6o9jo
+}
+
+body:json {
+  {
+   "title":"Scammer Title",
+   "body":"New content"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

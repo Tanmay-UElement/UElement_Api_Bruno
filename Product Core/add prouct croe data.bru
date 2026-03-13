@@ -1,0 +1,64 @@
+meta {
+  name: add prouct croe data
+  type: http
+  seq: 14
+}
+
+post {
+  url: http://localhost:3011/api/v1/products/
+  body: json
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1770180318260
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJhMmM4NjAwOS1iZDZmLTQ1M2EtYjQ1Yi03MmYyM2UxM2I5NzIiLCJ0ZW5hbnRJZCI6IjkxYTU3NTNkLTlkY2MtNDBhZi1hMmY4LTJkYWI4YjBhYWUzMSIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcxNTgwNzM0LCJleHAiOjE3NzE1ODE2MzR9.DsvDnxZHzylJouc7Pv5eoBG7ohnyprlbFx_ljhl-Gpc
+}
+
+body:json {
+  {
+    "name": "AI Drive Edge Unit",
+    "slug": "ai-drive-edge-unit",
+    "category": "hardware",
+    "to": "enterprise",
+    "isAi": true,
+    "isCube": false,
+    "isActive":false,
+    "hero": {
+      "title": "COMPACT. INTELLIGENT. FAST.",
+      "Image": "AI Drive’s U.2 form factor brings AI and storage together for seamless edge operations",
+      "Background": "Unleash real-time intelligence with edge-grade AI & massive onboard storage all in a compact, U.2 form factor",
+      "description": "AI Drive combines 160 TOPS of AI inferencing with 64TB of fault-tolerant NVMe storage, enabling high-throughput data capture, processing and analysis directly at the edge. Whether deployed in disconnected environments or integrated into enterprise workflows, it delivers unmatched performance without relying on cloud infrastructure"
+    },
+  
+    "keycapabilities": {
+      "AI at the Edge": "160 TOPS of onboard compute for real-time analytics",
+      "Massive Storage": "64TB NVMe fault-tolerant storage",
+      "Plug & Play": "Seamless U.2 compatibility"
+    },
+  
+    "accordingData": {
+      "Salary": "12345",
+      "Diploma": "In Product Manager"
+    },
+  
+    "sectionTwo": {
+      "Rugged Reliability": "Operates in disconnected environments",
+      "Low Power Mode": "Optimized for power-denied zones"
+    },
+  
+    "deploymentReadyPlatform": {
+      "Edge Deployment": "Instant edge-ready configuration",
+      "Scalable Architecture": "Expandable to petabyte-class systems"
+    }
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

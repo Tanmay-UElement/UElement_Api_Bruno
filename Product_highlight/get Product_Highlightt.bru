@@ -1,0 +1,24 @@
+meta {
+  name: get Product_Highlightt
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3011/api/v1/product-highlights
+  body: none
+  auth: bearer
+}
+
+headers {
+  x-tenant-slug: tanmay-1770180318260
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyZTdkZTIxMS1mNzgwLTQ2ZDEtYTJkMS1kZGMwNWNmNmRjNTIiLCJ0ZW5hbnRJZCI6IjFkZDQ0NDRmLWFhYmYtNDdiMy05YjJlLTFkMGY4YzgzMmQyZCIsImVtYWlsIjoidGFubWF5QHVlbGVtZW50LmluIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcwODk2NDcyLCJleHAiOjE3NzA4OTczNzJ9.tHdNIEb8cXGdz3LIBdMr51jxrq2TF7SMFMP3lbDpWVI
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
